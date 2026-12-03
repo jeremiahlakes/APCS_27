@@ -13,7 +13,7 @@ class starter {
         System.out.println("Please enter a difficulty level: 1, 2, or 3");
         int diff = sc.nextInt();
         sc.nextLine();
-
+        
         /* 
             Basics of the game:
             - Given a set of words, the player must memorize the colors
