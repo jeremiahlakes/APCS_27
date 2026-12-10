@@ -30,6 +30,29 @@ class starter {
 		/* ----------------------------------------------------------------------------------------- */
 		// Start here, use the array passwords
 
+        int a = 0; // Counter for valid passwords
+
+        if (passwords.length == 0) {
+            System.out.println("No passwords found.");
+        } else {
+            for (String password : passwords) {
+                if (password.length() < 8) {
+                    System.out.println(password + " is too short.");
+                } else if (!password.matches(".*[A-Z].*")) {
+                    System.out.println(password + " must contain at least one uppercase letter.");
+                } else if (!password.matches(".*[a-z].*")) {
+                    System.out.println(password + " must contain at least one lowercase letter.");
+                } else if (!password.matches(".*\\d.*")) {
+                    System.out.println(password + " must contain at least one digit.");
+                } else if (!password.matches(".*[!@#$%^&*()].*")) {
+                    System.out.println(password + " must contain at least one special character.");
+                } else {
+                    System.out.println(password + " is a valid password.");
+                    a++;
+                }
+            }
+        }
+       System.out.println("The number of valid passwords is " + a);
 		
 	}
 }
